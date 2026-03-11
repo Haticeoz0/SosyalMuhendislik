@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>2026 Yaz Dönemi Staj Programı</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Fjalla+One&display=swap');
+body {
+    font-family: 'Bitcount Prop Double Ink', sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085, #fbc2eb);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.form-container {
+    background: rgba(255,255,255,0.95);
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* @keyframes floatBox {
+    0% { transform: rotate(-2deg) translateY(0px); }
+    100% { transform: rotate(2deg) translateY(-10px); }
+} */
+
+h2 {
+    margin-bottom: 10px;
+    color: #ff4c4c;
+    text-shadow: 1px 1px #fff;
+}
+
+p {
+    color: #555;
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.5);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>STAJ BAŞVURU FORMU</h2>
+        <p>Lütfen bilgilerinizi eksiksiz doldurunuz!</p>
+        <form action="yonlendirme.html" method="post">
+            <input type="text" name="isim" placeholder="Adınız" required>
+            <input type="text" name="soyisim" placeholder="Soyadınız" required>
+            <input type="text" name="bolum" placeholder="Bölümünüz" required>
+            <input type="text" name="sinif" placeholder="Sınıfınız (1, 2, 3, 4)" required>
+            <button type="submit">Başvuruyu Tamamla</button>
+        </form>
+    </div>
+</body>
+</html>
